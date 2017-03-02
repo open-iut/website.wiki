@@ -1,5 +1,3 @@
-To contribute:
-
 **Feature/Bugfix**
 * Create a fork of this repo
 * Create a branch in your fork and make the changes.
