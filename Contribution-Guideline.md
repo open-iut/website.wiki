@@ -9,7 +9,8 @@ To contribute:
 **Code Review**
 Code review is the highest priority item. If you see any open pull request. Please consider reviewing and merging before picking up new work.
 
-**Commit Message**
+**Commit Message**:
+
 Commit messages follow the following format
 <type>(<scope>): <message>
 
