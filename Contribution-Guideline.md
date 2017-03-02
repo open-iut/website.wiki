@@ -6,8 +6,9 @@ To contribute:
 * Commit the changes in your branch and push to your fork
 * Create a pull request and wait for any of the maintainers to review your code
 
-**Code Review**
-Code review is the highest priority item. If you see any open pull request. Please consider reviewing and merging before picking up new work.
+**Code Review**:
+
+Code review is the highest priority item. If you see any open pull request, please consider reviewing and merging before picking up new work.
 
 **Commit Message**:
 
