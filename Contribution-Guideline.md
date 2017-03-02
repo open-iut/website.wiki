@@ -13,7 +13,8 @@ Code review is the highest priority item. If you see any open pull request, plea
 **Commit Message**:
 
 Commit messages follow the following format
-<type>(<scope>): <message>
+
+`<type>(<scope>): <message>`
 
 example: 
 fix(response): check data type before performing arithmatic
