@@ -15,8 +15,9 @@ Commit messages follow the following format
 `<type>(<scope>): <message>`
 
 example: 
-fix(response): check data type before performing arithmatic
-or Merge pull request from #234
+`fix(response): check data type before performing arithmatic`
+
+`Merge pull request from #234`
 
 Allowed types:
 - feat: A new feature
@@ -29,3 +30,5 @@ Allowed types:
 - chore: Changes to the build process or auxiliary tools and libraries such as documentation generation
 
 Commits starting with 'Merged' are passed through
+
+To enforce this format, create a file called `commit-msg` in your .git/hooks folder with [this](https://gist.github.com/afm-sayem/2cb8343d92f1415e64b90e1ba7cea35e) content.
