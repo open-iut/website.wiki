@@ -6,7 +6,7 @@
 
 **Code Review**:
 
-Code review is the highest priority item. If you see any open pull request, please consider reviewing and merging before picking up new work.
+Code review is the highest priority item. If you see any open pull request, please consider reviewing and giving feedback before picking up new work.
 
 **Commit Message**:
 
