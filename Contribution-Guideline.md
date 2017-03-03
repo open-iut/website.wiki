@@ -17,8 +17,6 @@ Commit messages follow the following format
 example: 
 `fix(response): check data type before performing arithmatic`
 
-`Merge pull request from #234`
-
 Allowed types:
 - feat: A new feature
 - fix: A bug fix
